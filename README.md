@@ -17,19 +17,19 @@ Which number you want to factor? 120
 Do you want to factor another number? (Y/N) n
 ```
 
-*(Dica: no editor do GitHub, você pode arrastar um print real do seu terminal aqui para deixar ainda mais visual!)*
+*(Dica: no editor do GitHub, pode arrastar uma captura de ecrã real do seu terminal para aqui para ficar ainda mais visual!)*
 
 ## Funcionalidades
-- [x] **Validação de entrada:** rejeita números menores ou iguais a 1 até que um valor válido seja digitado (`scanNum`).
-- [x] **Busca de divisores:** encontra o menor fator primo divisor do número atual (`searchDivider`).
+- [x] **Validação de entrada:** rejeita números menores ou iguais a 1 até que um valor válido seja introduzido (`scanNum`).
+- [x] **Procura de divisores:** encontra o menor fator primo divisor do número atual (`searchDivider`).
 - [x] **Notação exponencial limpa:** agrupa fatores repetidos com expoente (`2^3`) e omite o expoente quando aparece apenas uma vez (`3`) (`divideNum`).
-- [x] **Execução contínua:** permite fatorar múltiplos números em sequência com condição explícita de parada (`Y/N`).
+- [x] **Execução contínua:** permite fatorar múltiplos números em sequência com condição explícita de paragem (`Y/N`).
 
 ## Como o código está estruturado
-- `scanNum()`: lê o número do usuário e garante que seja maior que `1`.
+- `scanNum()`: lê o número do utilizador e garante que seja maior que `1`.
 - `searchDivider(int N)`: percorre a partir de `2` para encontrar o menor divisor de `N`.
 - `divideNum(int A, int B, int* vezes)`: divide o número pelo fator encontrado, conta quantas vezes a divisão ocorreu usando um ponteiro e imprime o termo formatado.
-- `main()`: gerencia o loop principal de repetição e a formatação do separador (`*`) entre os fatores.
+- `main()`: gere o ciclo principal de repetição e a formatação do separador (`*`) entre os fatores.
 
 ## Tecnologias utilizadas
 - **Linguagem:** C (`stdio.h`)
@@ -40,10 +40,10 @@ Do you want to factor another number? (Y/N) n
 
 Clone o repositório:
 ```bash
-git clone [https://github.com/SEU-USUARIO/fatorador-primos-c.git](https://github.com/SEU-USUARIO/fatorador-primos-c.git)
+git clone [https://github.com/OGuiRocha/fatorador-primos-c.git](https://github.com/OGuiRocha/fatorador-primos-c.git)
 ```
 
-Entre na pasta e compile o arquivo:
+Entre na pasta e compile o ficheiro:
 ```bash
 cd fatorador-primos-c
 gcc fat.c -o fat
@@ -52,9 +52,9 @@ gcc fat.c -o fat
 
 ## O que pratiquei com este projeto
 - Modularização de código com funções em C
-- Uso de **ponteiros** para atualizar variáveis fora do escopo da função (`int* vezes`)
+- Uso de **ponteiros** para atualizar variáveis fora do âmbito da função (`int* vezes`)
 - Estruturas de repetição com condições explícitas de saída
-- Validação de entradas do usuário no terminal
+- Validação de entradas do utilizador no terminal
 
 ## Autor
 Feito por **Guilherme Rocha** — [LinkedIn](https://www.linkedin.com/in/guilhermerocha0)
